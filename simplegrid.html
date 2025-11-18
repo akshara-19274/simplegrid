@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Rectangular 3x3 Grid - Sharp Corners</title>
+  <style>
+    body {
+      margin: 20px;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    table.grid {
+      border-collapse: separate;
+      border-spacing: 12px;
+    }
+    td.cell {
+      width: 180px;
+      height: 100px;
+      text-align: center;
+      vertical-align: middle;
+      font-weight: 700;
+      font-size: 36px;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    /* colors */
+    .c1 { background: #83d7ea; }
+    .c2 { background: #db2a2a; }
+    .c3 { background: #3b82f6; }
+    .c4 { background: #ffd24a;}
+    .c5 { background: #7c4bd6; }
+    .c6 { background: #46b45f; }
+    .c7 { background: #dc6018; }
+    .c8 { background: #0fa398; }
+    .c9 { background: #7a0f0f; }
+
+  </style>
+</head>
+<body>
+  <table class="grid" role="grid" aria-label="Rectangular numbers 1 to 9">
+    <tr>
+      <td class="cell c2" role="gridcell">2.</td>
+      <td class="cell c3" role="gridcell">3.</td>
+      <td class="cell c4" role="gridcell">4.</td>
+    </tr>
+    <tr>
+      <td class="cell c5" role="gridcell">5.</td>
+      <td class="cell c6" role="gridcell">6.</td>
+      <td class="cell c1" role="gridcell">1.</td>
+    </tr>
+    <tr>
+      <td class="cell c7" role="gridcell">7.</td>
+      <td class="cell c8" role="gridcell">8.</td>
+      <td class="cell c9" role="gridcell">9.</td>
+    </tr>
+  </table>
+</body>
+</html>
